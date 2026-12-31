@@ -2,16 +2,18 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="public/favicondark.png">
     <source media="(prefers-color-scheme: light)" srcset="public/faviconlight.png">
-    <img width=70 alt="Scheduling Algorithms" src="public/faviconlight.png">
+    <img width="70" alt="Scheduling Algorithms" src="public/faviconlight.png">
   </picture>
-  <h3 align="center">Scheduling Algorithms</h3>
+  <h3 align="center">CPU Scheduling Algorithm Simulator</h3>
   <p align="center">
-    <img src="https://badgen.net/badge/icon/typescript?icon=typescript&label" alt="typecript">
-    <img src="https://badgen.net/badge/icon/docker?icon=docker&label" alt="docker">
+    <img src="https://badgen.net/badge/icon/typescript?icon=typescript&label" alt="TypeScript">
+    <img src="https://badgen.net/badge/icon/docker?icon=docker&label" alt="Docker">
   </p>
 </p>
-<p align="center">This web application is designed to simulate and visualize various CPU scheduling algorithms. Users can input process details and see how different scheduling methods affect the execution of processes. The supported algorithms include: First-Come, First-Served (FCFS), Shortest Job First (SJF), Round Robin (RR), Priority Scheduling.</p>
-<p align="center"><a href="https://github.com/tagging-danger/">Live Demo</a></p>
+
+<p align="center">
+  An interactive Next.js web application to simulate and visualize CPU scheduling algorithms—First-Come, First-Served (FCFS), Shortest Job First (SJF), Round Robin (RR), and Priority Scheduling—so users can input process details and compare execution behavior.
+</p>
 
 ## Getting Started
 
@@ -19,57 +21,41 @@ Follow these steps to run this project on your local machine.
 
 1. **Clone the repository**
 
-   You need to clone the repository to your local machine. You can do this with the following command:
-
    ```shell
-   git clone https://github.com/tagging-danger/scheduling-algorithms.git
+   git clone https://github.com/tagging-danger/hybrid-scheduling-algorithm.git
+   cd hybrid-scheduling-algorithm
    ```
 
-2. **Navigate to the project directory**
-
-   Change your current directory to the project's directory with:
-
-   ```shell
-   cd scheduling-algorithms
-   ```
-
-3. **Install the dependencies**
-
-   Now, you can install the dependencies required for the project with:
+2. **Install dependencies**
 
    ```shell
    npm install
    ```
 
-4. **Run the application**
-
-   You can now run the application in development mode with:
+3. **Run the application**
 
    ```shell
    npm run dev
    ```
 
-   The application should now be running at http://localhost:3000 (or whatever port you have configured).
+   The application will be available at `http://localhost:3000`.
 
-### Docker Container
+### Run with Docker
 
-To run the application as a Docker container, you need to have Docker installed on your machine. Once Docker is installed, you can use the Docker Compose command:
+You can also run the containerized application with Docker Compose:
 
 ```shell
-docker compose up
+docker compose up --build
 ```
 
 ## Future Improvements
 
-Here are some features I'm planning to add in the future to improve the animation experience:
-
-- **Animation Timeline Control**: We plan to add a slider that will allow users to control the animation timeline. This will provide users with the ability to move forwards and backwards through the animation at their own pace.
-
-- **Animation Speed Control**: We're also planning to add a feature that will allow users to control the speed of the animation. This will give users the ability to slow down or speed up the animation as needed.
+- **Animation Timeline Control**: Add a timeline slider to scrub forwards and backwards through scheduling animations.
+- **Animation Speed Control**: Add playback speed controls to slow down or speed up execution visualizations.
 
 ## Contributing
 
-Contributions are welcome! Please submit a pull request or open an issue to discuss your ideas or report bugs.
+Contributions are welcome! Please submit a pull request or open an issue to discuss ideas or report bugs.
 
 ## License
 
